@@ -62,4 +62,4 @@ Citation metrics depend on the coverage of external databases and should be chec
 
 Your bibliography is stored in `data/paperazzi.sqlite`. Back it up by stopping Paperazzi and copying that file. Never commit your database or API key to a public repository.
 
-**License:** [MIT](LICENSE).
+License: [MIT](LICENSE).
