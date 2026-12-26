@@ -1,6 +1,15 @@
-# 📸 Paperazzi
+# Paperazzi
 
-**One team. Many papers. No duplicates.**
+```text
+          _____
+    _____|_____|_____
+   /  _              \
+  |  |_|    .---.     |
+  |        / === \    |     One team.
+  |       |  ===  |   |     Many papers.
+  |        \ === /    |     No duplicates.
+  |_________'---'_____|
+  ```
 
 Paperazzi helps research teams **find, clean up, and showcase their publications**. It brings scattered references into one bibliography, removes duplicates, and turns the results into useful statistics and exportable publication lists.
 
